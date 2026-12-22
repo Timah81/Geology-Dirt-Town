@@ -2,6 +2,12 @@
 
 Know what's beneath your bucket.
 
+## Download
+
+**[Download Ground Penetrating Radar 0.0.6.16 Beta (ZIP)](https://github.com/Timah81/Geology-Dirt-Town/raw/refs/heads/main/Ground_Penetrating_Radar_0.0.6.16_BETA.zip)**
+
+Install a compatible mod loader separately, then extract the ZIP into the game directory.
+
 GPR adds a subsurface overlay to the excavator's existing GPS/grade-control display. Green shows estimated outlines of buried rocks; gray indicates candidate hard ground. It does not alter terrain, machine physics, saves or material prices, and it does not identify minerals or their value.
 
 ## Recommended for Going to the Sun Road MT
@@ -21,16 +27,18 @@ For the current experimental source, supported loader versions are 4.0.6, 4.0.7,
 
 ## Release status
 
-Public binary releases are not yet available from this repository. Version 0.0.6.15 has user-verified green-rock stability; 0.0.6.16 is an experimental gray-hard-ground stability candidate. Both require further runtime/security verification before being offered as public downloads.
+0.0.6.16 is the current author-tested beta. Build tests passed and the author reports running it in-game. Independent antivirus clearance has not been established.
+
+ZIP SHA-256: `7bd050df14fd5b82a8cc294fac88eeea365e321f35f6fb61e9d4bb6f5f574dec`.
 
 The 0.0.6.13 package was flagged by six antivirus engines in its VirusTotal report. This is an unresolved warning; a native mod uses in-process memory reads and loader-provided hooks, but neither the intended behavior nor a source review alone establishes that a binary is safe. Do not disable antivirus or ignore warnings.
 
-## Installation (for a reviewed release ZIP)
+## Installation
 
 1. Close Dirt Town.
 2. Install the supported loader using its documentation.
 3. Back up and remove any older `mods/geology_probe` folder.
-4. Extract the verified release ZIP into the game directory beside the game executable, retaining its folder structure.
+4. Extract the GPR beta ZIP into the game directory beside the game executable, retaining its folder structure.
 5. Enter an excavator and open its existing GPS/grade-control display.
 
 Source ZIPs are not installable release packages. Check the exact version, SHA-256 and release notes before use. Remove the mod folder with the game closed to uninstall.
