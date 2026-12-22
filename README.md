@@ -6,7 +6,7 @@ Know what's beneath your bucket.
 
 **[Download Ground Penetrating Radar 0.0.6.16 Beta (ZIP)](https://github.com/Timah81/Geology-Dirt-Town/raw/refs/heads/main/Ground_Penetrating_Radar_0.0.6.16_BETA.zip)**
 
-Install a compatible mod loader separately, then extract the ZIP into the game directory.
+Install a compatible mod loader separately, then extract the ZIP into the game directory. In steam right click game select mange then click browse local files and put it in the mods folder.
 
 GPR adds a subsurface overlay to the excavator's existing GPS/grade-control display. Green shows estimated outlines of buried rocks; gray indicates candidate hard ground. It does not alter terrain, machine physics, saves or material prices, and it does not identify minerals or their value.
 
