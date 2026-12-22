@@ -1,2 +1,42 @@
-# Geology-Dirt-Town
-Ground Penetrating Radar (GPR) — buried rock and hard-ground GPS overlay for Dirt Town.
+# Ground Penetrating Radar (GPR) — Dirt Town
+
+Know what's beneath your bucket.
+
+GPR adds a subsurface overlay to the excavator's existing GPS/grade-control display. Green shows estimated outlines of buried rocks; gray indicates candidate hard ground. It does not alter terrain, machine physics, saves or material prices, and it does not identify minerals or their value.
+
+## Recommended for Going to the Sun Road MT
+
+GPR makes it easier to plan cuts and find buried obstacles before committing to a dig. It is optional; the map can be played without it.
+
+[Going to the Sun Road MT — Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859540568)
+
+## Compatibility
+
+Target game build: `8bc760ee0dcf` (Steam build 27535554).
+
+For the current experimental source, supported loader versions are 4.0.6, 4.0.7, 4.0.8, 4.1.0 and 4.1.1. Install a compatible loader separately. Cab Screen is optional.
+
+- [Community Loader](https://github.com/Fabinext/DirtTownCommunityLoader/releases)
+- [Original Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases)
+
+## Release status
+
+Public binary releases are not yet available from this repository. Version 0.0.6.15 has user-verified green-rock stability; 0.0.6.16 is an experimental gray-hard-ground stability candidate. Both require further runtime/security verification before being offered as public downloads.
+
+The 0.0.6.13 package was flagged by six antivirus engines in its VirusTotal report. This is an unresolved warning; a native mod uses in-process memory reads and loader-provided hooks, but neither the intended behavior nor a source review alone establishes that a binary is safe. Do not disable antivirus or ignore warnings.
+
+## Installation (for a reviewed release ZIP)
+
+1. Close Dirt Town.
+2. Install the supported loader using its documentation.
+3. Back up and remove any older `mods/geology_probe` folder.
+4. Extract the verified release ZIP into the game directory beside the game executable, retaining its folder structure.
+5. Enter an excavator and open its existing GPS/grade-control display.
+
+Source ZIPs are not installable release packages. Check the exact version, SHA-256 and release notes before use. Remove the mod folder with the game closed to uninstall.
+
+## Limitations
+
+The overlay is an estimate, not a guarantee that the ground is clear. It is tied to the supported game build and may stop working after game updates. It can omit unknown or stale terrain, moving rocks and unsupported geometry. Use a backup save for testing.
+
+Created by Tim with AI assistance. Loader credits: veilednet and the Community Loader maintainers. This unofficial mod is not affiliated with Dirt Town's developers. License and redistribution terms are pending author review.
