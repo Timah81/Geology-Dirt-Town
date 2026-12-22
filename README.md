@@ -4,9 +4,9 @@ Know what's beneath your bucket.
 
 ## Download
 
-**[Download Ground Penetrating Radar 0.0.6.16 Beta (ZIP)](https://github.com/Timah81/Geology-Dirt-Town/raw/refs/heads/main/Ground_Penetrating_Radar_0.0.6.16_BETA.zip)**
+**[Download Ground Penetrating Radar 0.0.6.17 Beta (ZIP)](https://github.com/Timah81/Geology-Dirt-Town/raw/refs/heads/main/Ground_Penetrating_Radar_0.0.6.17_BETA.zip)**
 
-Install a compatible mod loader separately, then extract the ZIP into the game directory. In steam right click game select manage then click browse local files and put it in the mods folder.
+Install a compatible mod loader separately, then extract the ZIP into the game directory. In Steam, right-click the game, select Manage, then Browse local files. Extract into that game folder so the mod lands in `mods/geology_probe` (not `mods/mods/geology_probe`).
 
 GPR adds a subsurface overlay to the excavator's existing GPS/grade-control display. Green shows estimated outlines of buried rocks; gray indicates candidate hard ground. It does not alter terrain, machine physics, saves or material prices, and it does not identify minerals or their value.
 
@@ -20,16 +20,16 @@ GPR makes it easier to plan cuts and find buried obstacles before committing to 
 
 Target game build: `8bc760ee0dcf` (Steam build 27535554).
 
-For the current experimental source, supported loader versions are 4.0.6, 4.0.7, 4.0.8, 4.1.0 and 4.1.1. Install a compatible loader separately. Cab Screen is optional.
+Supported loader versions are 4.0.6, 4.0.7, 4.0.8, 4.1.0 and 4.1.1. Install a compatible loader separately. Cab Screen is optional.
 
 - [Community Loader](https://github.com/Fabinext/DirtTownCommunityLoader/releases)
 - [Original Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases)
 
 ## Release status
 
-0.0.6.16 is the current author-tested beta. Build tests passed and the author reports running it in-game. Independent antivirus clearance has not been established.
+0.0.6.17 is the current author-tested beta. Build tests passed and the author confirms the temporary square outlines after breaking rocks are fixed in-game. The update preserves verified rock shapes across rock-list changes and suppresses provisional square outlines; the gray hard-ground overlay is unchanged. Newly created or unsupported shapes may be briefly absent or omitted. Independent antivirus clearance has not been established.
 
-ZIP SHA-256: `7bd050df14fd5b82a8cc294fac88eeea365e321f35f6fb61e9d4bb6f5f574dec`.
+ZIP SHA-256: `c0b2e01cfb5379da42ba88ae0f1c75a881accae11c6811be05e791ec1d969e38`.
 
 The 0.0.6.13 package was flagged by six antivirus engines in its VirusTotal report. This is an unresolved warning; a native mod uses in-process memory reads and loader-provided hooks, but neither the intended behavior nor a source review alone establishes that a binary is safe. Do not disable antivirus or ignore warnings.
 
